@@ -1,3 +1,5 @@
+<h1 align="center">Examens Python</h1>
+
 Vous trouverez ici des exemples de sujets d'examen pour tester vos compétences en programmation Python. Chaque sujet contient des tâches à réaliser pour mettre en pratique vos connaissances sur les algorithmes de tri, la programmation orientée objet, ou encore les décorateurs et générateurs en Python.
 
 - [Voyageur de commerce (TSP)](Voyageur%20de%20commerce.md)
