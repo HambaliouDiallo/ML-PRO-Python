@@ -8,12 +8,33 @@ Contexte : La recherche dichotomique (binary search) est une méthode efficace p
 ## 1. Implémentation de la Recherche Dichotomique 
 
 Tâches :
-	1.	Écrire une fonction binary_search(sorted_list, target) qui :
-- Prend en entrée une liste triée sorted_list (de nombres ou de chaînes de caractères, au choix, mais cohérente) et une valeur target à rechercher.
-- Retourne l’indice où la valeur target se trouve, si elle est présente dans la liste.
-- Retourne -1 si l’élément n’est pas trouvé.
-Vous veillerez à ce que votre fonction soit itérative (pas de récursion) et qu’elle ait une complexité en O(log n).
-	2.	Tester votre fonction sur au moins trois cas différents :
+
+1.	Écrire une fonction binary_search(sorted_list, target) qui :
+
+	- Prend en entrée une liste triée sorted_list (de nombres ou de chaînes de caractères, au choix, mais cohérente) et une valeur target à rechercher.
+	- Retourne l’indice où la valeur target se trouve, si elle est présente dans la liste, avec la méthode de recherche dichotomique.
+	- Retourne -1 si l’élément n’est pas trouvé.
+
+Vous veillerez à ce que votre fonction soit itérative (pas de récursion).
+
+Voici le détail de l’algorithme de recherche dichotomique :
+
+- Initialiser deux variables, low et high, qui représentent les indices de début et de fin de la liste à explorer. Au départ, low est à 0 et high est l'indice du dernier élément.
+- Répéter les étapes suivantes tant que low <= high :
+- Calculer l’indice qui se trouve au milieu de la liste, arrondi à l’entier inférieur.
+- Si l'élément à cet indice est égal à la valeur cherchée, retourner cet élément.
+- Sinon, si l'élément recherché est plus grand que l'élément au milieu, mettre à jour low pour être mid + 1. et donc chercher dans la moitié supérieure.
+- Sinon, mettre à jour high = mid - 1 pour chercher dans la moitié inférieure.
+- Si on sort de la boucle sans avoir trouvé la valeur, retourner -1.
+
+Exemple:
+
+![dichotomie](dichotomie.png)
+
+Vidéo en plus : https://www.youtube.com/watch?v=0vOS48RiOag
+
+
+2.	Tester votre fonction sur au moins trois cas différents :
 - Une recherche où l’élément est présent au milieu de la liste.
 - Une recherche où l’élément n’est pas présent.
 - Une recherche où l’élément est présent aux extrémités (début ou fin) de la liste.

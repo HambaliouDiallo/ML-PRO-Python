@@ -45,20 +45,24 @@ Autonomie: 300 km
 - Ajouter une méthode ajouter_voiture(voiture) qui prend en paramètre un objet de type Voiture (ou VoitureElectrique) et l’ajoute à l’inventaire.
 - Ajouter une méthode afficher_inventaire() qui affiche la liste des voitures disponibles, en appelant afficher_info() sur chacune.
 - Ajouter une méthode vendre_voiture(marque, modele) qui :
-- Recherche dans l’inventaire une voiture correspondant à la marque et au modele.
-- Si trouvée, la retire de l’inventaire et affiche un message de vente du type :
+  - Recherche dans l’inventaire une voiture correspondant à la marque et au modele.
+  - Si trouvée, la retire de l’inventaire et affiche un message de vente du type :
 
-La voiture Peugeot 308 a été vendue.
+  La voiture Peugeot 308 a été vendue.
 
-- Si aucune voiture ne correspond, afficher un message indiquant que la voiture n’a pas été trouvée.
+  - Si aucune voiture ne correspond, afficher un message indiquant que la voiture n’a pas été trouvée.
+- Créer une méthode qui calcule le prix total de toutes les voitures en inventaire et le prix moyen.
+- Surcharger la méthode __str__ pour afficher le nom de la concession et le nombre de voitures en inventaire.
+
 
 ## 4.	Main / Tests
 - Créer une instance de Concession (par exemple Concession("Concession du Centre")).
-- Créer au moins 3 instances de Voiture et 2 instances de VoitureElectrique, avec des valeurs variées.
+- Créer au moins 3 instances de Voiture et VoitureElectrique, avec des valeurs variées.
 - Ajouter toutes ces voitures à la concession.
 - Afficher l’inventaire complet.
 - Tenter de vendre une voiture existante et une voiture inexistante, vérifier que le message affiché est correct.
-- Afficher à nouveau l’inventaire après la vente.
+- Utiliser la méthode print sur l’instance de Concession pour afficher le nom et le nombre de voitures en inventaire.
+- Afficher le prix total et le prix moyen des voitures en inventaire.
 
 ## 5.	Question conceptuelle (en commentaire dans le code)
 - Expliquez en quelques lignes l’intérêt de l’héritage en POO. Pourquoi créer une classe VoitureElectrique héritant de Voiture plutôt que de tout réécrire dans une classe indépendante ?

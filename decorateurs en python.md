@@ -5,10 +5,10 @@ Sujet : Les décorateurs en Python sont un moyen pratique de modifier le comport
 
 Tâches :
 1. Décorateur de Journalisation Simple
-        - Écrire un décorateur @journaliser qui, appliqué à une fonction, affiche :
-        - Le nom de la fonction appelée
-        - Les arguments positionnels et nommés passés à cette fonction
-        - La fonction décorée doit ensuite s’exécuter normalement et retourner son résultat.
+     - Écrire un décorateur @journaliser qui, appliqué à une fonction, affiche :
+       - Le nom de la fonction appelée
+       - Les arguments positionnels et nommés passés à cette fonction
+       - La fonction décorée doit ensuite s’exécuter normalement et retourner son résultat.
 
 Exemple d’utilisation :
 
