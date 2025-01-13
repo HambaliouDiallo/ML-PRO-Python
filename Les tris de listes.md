@@ -4,8 +4,7 @@ Durée : 30 minutes
 
 Explications du tri à bulles: Le tri à bulles compare des paires d’éléments adjacents dans une liste et les échange s’ils ne sont pas dans le bon ordre (du plus petit au plus grand). On répète ce processus autant de fois que nécessaire jusqu’à ce que la liste soit totalement triée. L’idée est que, comme des bulles dans l’eau, les plus grands éléments « remontent » progressivement vers la fin de la liste.
 
-Schéma :
-
+Algorithme :
 1.	On regarde la liste du début à la fin.
 2.	Pour chaque paire d’éléments (positions i et i+1), on compare :
     -	Si l’élément à gauche est plus grand, on échange.
@@ -83,10 +82,10 @@ Durée : 30 minutes
 Explications du tri par insertion: Le tri par insertion consiste à parcourir la liste élément par élément, en considérant que les éléments avant la position courante sont déjà triés. On « insère » alors le nouvel élément dans la partie déjà triée à la bonne place.
 
 Étapes principales :
-	1.	On commence au deuxième élément de la liste (car le premier est déjà « trié » tout seul).
-	2.	On prend la valeur courante (disons `val`) et on la compare aux éléments situés avant elle.
-	3.	Tant qu’un élément précédent est plus grand que `val`, on le décale d’une position vers la droite.
-	4.	Quand on a trouvé l’emplacement correct, on place `val`.
+1.	On commence au deuxième élément de la liste (car le premier est déjà « trié » tout seul).
+2.	On prend la valeur courante (disons `val`) et on la compare aux éléments situés avant elle.
+3.	Tant qu’un élément précédent est plus grand que `val`, on le décale d’une position vers la droite.
+4.	Quand on a trouvé l’emplacement correct, on place `val`.
 
 Cette méthode est très efficace si la liste est déjà presque triée, mais devient moins efficace sur de très grandes listes totalement désordonnées.
 
@@ -120,14 +119,14 @@ Liste initiale : [8, 3, 5, 2, 9, 1]
 
 -	On la coupe en deux : [8, 3, 5] et [2, 9, 1]
 -	On trie [8, 3, 5] en la recoupant en [8] et [3, 5] :
-     -	[8] est déjà trié
+     -	[] est déjà trié
      -	[3, 5] → recoupé en [3] et [5] → puis fusion → [3, 5]
      -	fusion de [8] et [3, 5] → [3, 5, 8]
 -	On trie [2, 9, 1] de même en la coupant en [2] et [9, 1] :
-     -	[2] déjà trié
+     -	[ 2] est déjà trié
      -	[9, 1] → recoupé en [9] et [1] → fusion → [1, 9]
      -	fusion de [2] et [1, 9] → [1, 2, 9]
 -	On fusionne enfin [3, 5, 8] et [1, 2, 9] pour obtenir [1, 2, 3, 5, 8, 9].
 
 
-Pour le code, on va écrire une fonction auxiliaire fusionner(left, right) qui prend en paramètre deux listes déjà triées et renvoie une liste fusionnée et triée.
+Pour le code, on va écrire une fonction auxiliaire `fusionner(left, right)` qui prend en paramètre deux listes déjà triées et renvoie une liste fusionnée et triée.
