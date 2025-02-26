@@ -2,7 +2,7 @@
     <img src="https://github.com/user-attachments/assets/4f74dcb8-b636-48c9-b1fd-8dcd3b8c84fb" alt="Logo" height="120" width="210">
 </div>
 
-<h1 align="center">Examens Python</h1>
+<h1 align="center">Cours et examens Python</h1>
 
 Vous trouverez ici les notebooks sur le cours Python ainsi que des exemples de sujets d'examen pour tester vos compétences en programmation Python. 
 
