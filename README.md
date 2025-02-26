@@ -25,6 +25,8 @@ Vous trouverez ici les notebooks sur le cours Python ainsi que des exemples de s
 - [PEP8](/Cours%20débutant/13_PEP8.ipynb)
 - [Structurer son code](/Cours%20débutant/14_Structurer%20son%20code.ipynb)
 - [Écrire des docstrings](/Cours%20débutant/15_Docstrings.ipynb)
+- [Gestion des fichiers](/Cours%20débutant/16_Gestion%20des%20fichiers.ipynb)
+- [Module JSON](/Cours%20débutant/17_Module%20JSON.ipynb)
 
 ### Intermédiaire
 
@@ -34,6 +36,9 @@ Vous trouverez ici les notebooks sur le cours Python ainsi que des exemples de s
 - [Gérer les exceptions](/Cours%20intermédiaire/04_Gerer%20les%20exceptions.ipynb)
 - [Module Logging](/Cours%20intermédiaire/05_Module%20Logging.ipynb)
 - [Portée des variables](/Cours%20intermédiaire/06_Portee%20des%20variables.ipynb)
+- [Module re](/Cours%20intermédiaire/07_Module%20re.ipynb)
+- [Lambdas et outils fonctionnels](/Cours%20intermédiaire/08_Lambdas%20et%20outils%20fonctionnels.ipynb)
+- [Récursivité](/Cours%20intermédiaire/09_Recursivite.ipynb)
 
 ### Avancé
 
@@ -41,6 +46,7 @@ Vous trouverez ici les notebooks sur le cours Python ainsi que des exemples de s
 - [Les décorateurs](/Cours%20avancé/02_Les%20decorateurs.ipynb)
 - [Les générateurs](/Cours%20avancé/03_Les%20generateurs.ipynb)
 - [Programmation asynchrone](/Cours%20avancé/04_Programmation%20asynchrone.ipynb)
+- [Multi Threading](/Cours%20avancé/05_Multi%20threading.ipynb)
 
 # Examens
 
