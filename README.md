@@ -58,4 +58,4 @@ Chaque sujet contient des tâches à réaliser pour mettre en pratique vos conna
 - [Les algorithmes de tri](Examens%20python/Les%20tris%20de%20listes.md)
 - [Les générateurs](Examens%20python/g%C3%A9n%C3%A9rateurs%20en%20python.md)
 - [Les décorateurs](Examens%20python/decorateurs%20en%20python.md)
-
+- [Module functools](/Cours%20avancé/06_Module%20functools.ipynb)
