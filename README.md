@@ -20,12 +20,12 @@ Vous trouverez ici les notebooks sur le cours Python ainsi que des exemples de s
 - [Les tuples](/01%20Cours%20débutant/08_Les%20tuples.ipynb)
 - [Les ensembles](/01%20Cours%20débutant/09_Les%20ensembles.ipynb)
 - [Les dictionnaires](/01%20Cours%20débutant/10_Les%20dictionnaires.ipynb)
-- [Les fonctions](/01%20Cours%20débutant/11_Les%20fonctions.ipynb)
-- [Écrire des docstrings](/01%20Cours%20débutant/12_Docstrings.ipynb)
-- [Les modules de base](/01%20Cours%20débutant/13_Les%20modules%20de%20base.ipynb)
+- [Gestion des fichiers](/01%20Cours%20débutant/11_Gestion%20des%20fichiers.ipynb)
+- [Les fonctions](/01%20Cours%20débutant/12_Les%20fonctions.ipynb)
+- [Écrire des docstrings](/01%20Cours%20débutant/13_Docstrings.ipynb)
 - [Structurer son code](/01%20Cours%20débutant/14_Structurer%20son%20code.ipynb)
 - [PEP8](/01%20Cours%20débutant/15_PEP8.ipynb)
-- [Gestion des fichiers](/01%20Cours%20débutant/16_Gestion%20des%20fichiers.ipynb)
+- [Les modules de base](/01%20Cours%20débutant/16_Les%20modules%20de%20base.ipynb)
 
 
 ### Intermédiaire
