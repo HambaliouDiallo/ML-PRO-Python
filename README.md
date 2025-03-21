@@ -54,9 +54,10 @@ Vous trouverez ici les notebooks sur le cours Python ainsi que des exemples de s
 
 Chaque sujet contient des tâches à réaliser pour mettre en pratique vos connaissances sur les algorithmes de tri, la programmation orientée objet, ou encore les décorateurs et générateurs en Python.
 
-- [Voyageur de commerce (TSP)](Examens%20python/Voyageur%20de%20commerce.md)
-- [Binary Search](Examens%20python/Recherche%20Binary%20Search.md)
-- [POO avec Python](Examens%20python/POO%20avec%20python.md)
-- [Les algorithmes de tri](Examens%20python/Les%20tris%20de%20listes.md)
-- [Les générateurs](Examens%20python/Générateurs%20en%20python.md)
-- [Les décorateurs](Examens%20python/decorateurs%20en%20python.md)
+- [Voyageur de commerce (TSP)](/04%20Examens%20python/Voyageur%20de%20commerce.md) - [Correction](/05%20Corrections/Corrections%20examens/CORRECTION%20voyageur%20de%20commerce.ipynb)
+- [Binary Search](/04%20Examens%20python/Recherche%20Binary%20Search.md) - [Correction](/05%20Corrections/Corrections%20examens/CORRECTION%20Recherche%20Binary%20Search.ipynb)
+- [POO avec Python](/04%20Examens%20python/POO%20avec%20python.md) - [Correction](/05%20Corrections/Corrections%20examens/CORRECTION%20POO%20avec%20python.ipynb)
+- [Les algorithmes de tri](/04%20Examens%20python/Les%20tris%20de%20listes.md) - [Correction](/05%20Corrections/Corrections%20examens/CORRECTION%20Les%20tris%20de%20listes.ipynb)
+- [Les générateurs](/04%20Examens%20python/Générateurs%20en%20python.md) - [Correction](/05%20Corrections/Corrections%20examens/CORRECTION%20Generateurs%20en%20python.ipynb)
+- [Les décorateurs](/04%20Examens%20python/decorateurs%20en%20python.md) - [Correction](/05%20Corrections/Corrections%20examens/CORRECTION%20decorateurs%20en%20python.ipynb)
+
