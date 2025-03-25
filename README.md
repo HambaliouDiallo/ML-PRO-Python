@@ -26,6 +26,7 @@ Vous trouverez ici les notebooks sur le cours Python ainsi que des exemples de s
 - [Structurer son code](/01%20Cours%20débutant/14_Structurer%20son%20code.ipynb)
 - [PEP8](/01%20Cours%20débutant/15_PEP8.ipynb)
 - [Les modules de base](/01%20Cours%20débutant/16_Les%20modules%20de%20base.ipynb)
+- [Un premier projet](/01%20Cours%20débutant/17_Projet%20énoncé.ipynb)
 
 
 ### Intermédiaire
@@ -39,6 +40,9 @@ Vous trouverez ici les notebooks sur le cours Python ainsi que des exemples de s
 - [Module re](/02%20Cours%20intermédiaire/07_Module%20re.ipynb)
 - [Lambdas et outils fonctionnels](/02%20Cours%20intermédiaire/08_Lambdas%20et%20outils%20fonctionnels.ipynb)
 - [Récursivité](/02%20Cours%20intermédiaire/09_Recursivite.ipynb)
+- [Projet: Épopée des cités perdues](/02%20Cours%20intermédiaire/10_Projet_Épopée%20des%20cités%20perdues.ipynb)
+- [Projet: Usine](/02%20Cours%20intermédiaire/10_Projet_Usine_énoncé.ipynb)
+
 
 ### Avancé
 
