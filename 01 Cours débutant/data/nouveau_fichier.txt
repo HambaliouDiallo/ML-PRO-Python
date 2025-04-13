@@ -1,2 +1,3 @@
-Bienvenue en formation Data Science !
-Deuxième ligne du texte.
+Bienvenue dans la formation ML-PRO !
+J'espere que vous apprenez bien ! :) 
+n'oubliez pas de prendre des notes !
