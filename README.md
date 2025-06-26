@@ -41,7 +41,6 @@ Vous trouverez ici les notebooks sur le cours Python ainsi que des exemples de s
 - [Lambdas et outils fonctionnels](/02%20Cours%20intermédiaire/08_Lambdas%20et%20outils%20fonctionnels.ipynb)
 - [Récursivité](/02%20Cours%20intermédiaire/09_Recursivite.ipynb)
 - [Projet: Épopée des cités perdues](/02%20Cours%20intermédiaire/10_Projet_Épopée%20des%20cités%20perdues.ipynb)
-- [Projet: Usine](/02%20Cours%20intermédiaire/10_Projet_Usine_énoncé.ipynb)
 
 
 ### Avancé
