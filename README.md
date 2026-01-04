@@ -26,32 +26,38 @@ Vous trouverez ici les notebooks sur le cours Python ainsi que des exemples de s
 - [Structurer son code](/01%20Cours%20débutant/14_Structurer%20son%20code.ipynb)
 - [PEP8](/01%20Cours%20débutant/15_PEP8.ipynb)
 - [Les modules de base](/01%20Cours%20débutant/16_Les%20modules%20de%20base.ipynb)
-- [Un premier projet](/01%20Cours%20débutant/17_Projet%20énoncé.ipynb)
+- [Un premier projet](/01%20Cours%20débutant/17_Projet.ipynb)
 
 
 ### Intermédiaire
 
 - [POO en Python](/02%20Cours%20intermédiaire/01_POO.ipynb)
-- [Module collections](/02%20Cours%20intermédiaire/02_Module%20collections.ipynb)
-- [Module itertools](/02%20Cours%20intermédiaire/03_Module%20itertools.ipynb)
-- [Gérer les exceptions](/02%20Cours%20intermédiaire/04_Gerer%20les%20exceptions.ipynb)
-- [Module Logging](/02%20Cours%20intermédiaire/05_Module%20Logging.ipynb)
-- [Portée des variables](/02%20Cours%20intermédiaire/06_Portee%20des%20variables.ipynb)
-- [Module re](/02%20Cours%20intermédiaire/07_Module%20re.ipynb)
-- [Lambdas et outils fonctionnels](/02%20Cours%20intermédiaire/08_Lambdas%20et%20outils%20fonctionnels.ipynb)
-- [Récursivité](/02%20Cours%20intermédiaire/09_Recursivite.ipynb)
-- [Projet: Épopée des cités perdues](/02%20Cours%20intermédiaire/10_Projet_Épopée%20des%20cités%20perdues.ipynb)
+- [Programmation fonctionnelle](/02%20Cours%20intermédiaire/02_Programmation_fonctionnelle.ipynb)
+- [Gérer les exceptions](/02%20Cours%20intermédiaire/03_Gerer%20les%20exceptions.ipynb)
+- [Portée des variables](/02%20Cours%20intermédiaire/04_Portee%20des%20variables.ipynb)
+- [Récursivité](/02%20Cours%20intermédiaire/05_Recursivite.ipynb)
+- [Module collections](/02%20Cours%20intermédiaire/06_Module%20collections.ipynb)
+- [Module itertools](/02%20Cours%20intermédiaire/07_Module%20itertools.ipynb)
+- [Module Logging](/02%20Cours%20intermédiaire/08_Module%20Logging.ipynb)
+- [Module re](/02%20Cours%20intermédiaire/09_Module%20re.ipynb)
+- [Module requests](/02%20Cours%20intermédiaire/10_Module_resquests.ipynb)
+- [Projets](/02%20Cours%20intermédiaire/12_Projets.ipynb)
 
 
 ### Avancé
 
-- [Créer et distribuer des packages](/03%20Cours%20avancé/01_Creer%20packages%20python.ipynb)
-- [Les décorateurs](/03%20Cours%20avancé/02_Les%20decorateurs.ipynb)
-- [Les générateurs](/03%20Cours%20avancé/03_Les%20generateurs.ipynb)
-- [Programmation asynchrone](/03%20Cours%20avancé/04_Programmation%20asynchrone.ipynb)
-- [Multi Threading](/03%20Cours%20avancé/05_Multi%20threading.ipynb)
-- [Module functools](/03%20Cours%20avancé/06_Module%20functools.ipynb)
-- [Module Sys](/03%20Cours%20avancé/07_Module_sys.ipynb)
+- [Tests unitaires](/03%20Cours%20avancé/01_Tests_unitaires.ipynb)
+- [Les décorateurs](/03%20Cours%20avancé/02_Decorateurs.ipynb)
+- [Les générateurs](/03%20Cours%20avancé/03_Generateurs.ipynb)
+- [Multi Threading](/03%20Cours%20avancé/04_Multithreading.ipynb)
+- [Multi Processing](/03%20Cours%20avancé/05_Multiprocessing.ipynb)
+- [Programmation asynchrone](/03%20Cours%20avancé/06_Programmation_asynchrone.ipynb)
+- [Module functools](/03%20Cours%20avancé/07_Module%20functools.ipynb)
+- [Module sys](/03%20Cours%20avancé/08_Module_sys.ipynb)
+- [Module GC](/03%20Cours%20avancé/09_Module_GC.ipynb)
+- [Distribuer son package](/03%20Cours%20avancé/10_Distribuer_son_package.ipynb)
+- [Projet](/03%20Cours%20avancé/11_Projet_avancé.md)
+
 
 # Examens
 
